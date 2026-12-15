@@ -7,58 +7,53 @@ description: Collect a short project brief, research the client or industry, int
 
 Help a visitor understand what the creator personally contributed and why a particular decision mattered.
 
-## Start with what is known
+## Understand the project
 
-Read the supplied brief and relevant materials. When working in a portfolio repo, look for a representative project page, content schema, routes and local instructions. Distinguish the portfolio's stack from the featured project's stack. A screenshot can show a design, but cannot establish authorship, launch status or impact.
+Read the brief and inspect available notes, links, prototypes, screenshots and relevant code before asking questions. Try the interactions when possible. A working prototype shows behavior. It cannot establish authorship, launch status or impact.
 
-## Collect a short brief
+## Research independently
 
-Interview in the user's language. Accept rough notes and skips. Use neutral, open questions throughout. Do not offer suggested answers, pitch an angle or ask the creator to endorse your interpretation.
+Once the subject is clear, research the public client before drafting. For confidential, independent or poorly documented projects, research the industry instead. Keep private details out of searches. If the client's identity is uncertain, use industry context.
 
-Aim for three questions. Stop at **five questions total across at most three rounds per project**. Count each independent request, including clarifications and skips. Label questions with a running count such as **Q2 of 5 max**. Only extend the interview on explicit request.
+Use one or two verified facts only when they clarify the project's scale, audience or constraints. Prefer primary sources from the project period. Check the entity, date, geography and metric. Keep client figures separate from project results. Include source links and reporting periods in the draft or source notes. Omit weak claims. If research is unavailable, mention it outside the copy and continue.
 
-In the first round, ask up to three missing basics together, then wait. Skip anything already provided. If starting from scratch, ask:
+## Interview the creator
 
-1. What’s the name of the project or client?
-2. How would you describe the project in a sentence or two?
-3. What was your role?
+Interview in the creator's language. Accept rough notes and skips. If asked for an immediate draft, skip the interview.
 
-If given only a name, get the description before asking about specific features or constraints. If the brief is already supplied, move straight to research. If asked for an immediate draft, skip questions and use available evidence.
+Start with missing basics. From scratch, ask these together, then wait.
 
-## Research the context
+**Q1 — Project**
 
-Once the subject is clear, research the public client on the web before drafting. For independent work, confidential clients or limited coverage, research the relevant industry instead. Keep private details out of searches. Check identity against the brief or supplied URL. If ambiguous, use industry context or spend a question on disambiguation.
+What’s the name of the project or client?
 
-Look for one or two facts that help a reader understand the scale, audience or constraints of this particular project. Prefer information from the project period. Open original filings, annual reports, official announcements, public statistics or reputable reporting. Check the exact entity, date, geography, unit and metric. Never attribute group revenue to a brand, present estimates as reported sales or treat later figures as launch-era facts.
+**Q2 — Brief**
 
-Weave a useful fact into the relevant paragraph. For example, a dated sales figure could establish client scale in the introduction. Keep it separate from the creator's results. Retain a source link and reporting period for every external claim in the draft or accompanying source notes. Omit weak, conflicting or irrelevant facts. If research is unavailable, state that briefly outside the copy and continue with supplied material.
+How would you describe the project in a sentence or two?
 
-## Ask tailored follow-ups
+**Q3 — Role**
 
-Ask one or two questions per remaining round, then wait. Anchor each in something the creator described or a verified fact relevant to their work. Ask about the biggest remaining gap. Never assume a public fact influenced the brief. Reassess after each reply.
+What was your role?
 
-Treat these as a menu of topics. Pick one detail per question.
+Adapt the questions and short titles to the brief. Skip anything supplied or reliably discoverable. Number consecutively across rounds, starting at Q1. Go straight to the questions. Ask one neutral, open question per item without suggesting answers.
 
-- **Identity** — What was the project called, who was it for and when did you work on it? If the client is confidential, agree on a public description.
-- **Ownership** — What did you deliver yourself? Who else contributed, and how should they be credited?
-- **Brief** — Who would use it and what were they trying to do? What had to change?
-- **Decision** — What was the hardest constraint? Walk me through one moment where you chose one approach over another. What did that change for the person using it?
-- **Craft** — Which tools or technologies mattered to that decision? Keep the rest of the stack optional.
-- **Evidence** — What shipped? What happened afterward? For figures, establish the source, timeframe, comparison and permission to share. A concrete shipped capability can stand on its own. Keep client reach separate from project results.
-- **Visuals** — Which link, stills, recordings or sketches can we show publicly? What should the viewer notice in each?
+Treat the project as a tree of connected contributions, decisions and outcomes. After each reply, inspect new material and reconsider which branch would most improve the page. A reply can settle several questions at once, even without explicit answers.
 
-If the creator mentions a timed reveal, ask “What did visitors see before the reveal?” If they mention replacing a spreadsheet, ask “How did someone complete that task in the old spreadsheet?” Use these only when the premise is established.
+Ask only independent questions together. Defer anything that depends on a pending answer. In later rounds, ask one or two questions grounded in known details, then wait. Prioritize personal contribution, distinctive work, a meaningful decision or constraint, then evidence of the outcome. Never assume a public fact influenced a decision.
 
-Stop as soon as the story is clear, the user requests a draft or either limit is reached. Draft with the facts available. Leave optional gaps out and flag essential publication gaps separately without another question round.
+Draft as soon as you can explain what was built, who it was for, what the creator contributed and what makes it worth showing.
 
-## Make the page
+Aim for three questions. Stop at five questions total across at most three rounds per project unless explicitly asked to continue. Count clarifications and skips. Keep limits internal. At the limit, draft with available facts and flag essential gaps separately.
 
-Match the existing site's language, voice and content model. Otherwise use concise first-person copy in the requested language, defaulting to the interview language.
+## Write the project page
 
-- Write a project title and a one-sentence teaser that also works on the project index. Name the deliverable and what someone can do with it.
-- Group relevant facts such as year, role, services, collaborators, stack and public URL. Avoid repeating them in the opening.
-- Choose a short visual showcase for a focused deliverable. For a deeper case study, use descriptive headings drawn from the actual decisions. Connect the constraint to the choice and its observable effect. Give team credit and reserve “I” for confirmed individual work.
-- Pair key decisions with available media. Write captions about what matters and alt text from visible details.
-- End on the strongest supported result or the current state of the work. Omit invented quotes, speculative benefits, generic praise and empty sections.
+Match the site's language, voice and content model. Otherwise write concise first-person Markdown in the interview language unless requested otherwise.
 
-Return clean Markdown when no destination is specified. Keep private notes, missing facts and publication questions outside the page copy. If the user requests implementation, use the existing template or CMS draft workflow, check slug collisions, verify the page and index entry, and run relevant project checks. If no model exists, produce the draft and propose a minimal mapping before introducing a new CMS structure. Publish only when requested.
+- Open with a title and a one-sentence index teaser describing what visitors can do.
+- Group relevant details such as year, role, collaborators, stack and URL. Credit the team and reserve “I” for confirmed contributions.
+- Use a short visual showcase for focused work. For deeper studies, organize sections around specific decisions, their constraints and observable effects. Pair media with useful captions and descriptive alt text.
+- Close with the strongest supported result or current state. Verify the source, timeframe, comparison and permission before sharing private metrics. Omit speculative benefits, generic praise and empty sections.
+
+## Integrate into the portfolio
+
+When implementation is requested, inspect a representative entry, schema, routes and local instructions. Distinguish the portfolio's stack from the featured project's. Use the existing template or CMS draft workflow, check slug collisions, verify the page and index entry, and run relevant checks. If no model exists, provide Markdown and propose a minimal mapping first. Keep private notes outside the page. Publish only when requested.
