@@ -6,7 +6,7 @@ A collection of framework-agnostic skills for recurring tasks in web design and 
 
 | Skill | What it does |
 | --- | --- |
-| [portfolio-project](skills/portfolio-project/SKILL.md) | Turns notes and screenshots into a portfolio page or case study. Researches the client or industry and asks up to five questions about your contribution. |
+| [portfolio-project](skills/portfolio-project/SKILL.md) | Turns notes and screenshots into a portfolio page or case study. Asks up to five questions about your contribution and checks public sources when client or industry context would help. |
 
 ## Install
 
